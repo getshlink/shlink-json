@@ -8,6 +8,6 @@ on:
 
 jobs:
   ci:
-    uses: shlinkio/github-actions/.github/workflows/php-lib-ci.yml@main
+    uses: getshlink/github-actions/.github/workflows/php-lib-ci.yml@main
     with:
       tests: false
